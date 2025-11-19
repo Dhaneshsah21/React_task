@@ -1,37 +1,43 @@
-import  './App.css'
-import Banner from './components/Banner'
-import Crew from './components/Crew'
-import Tickets from './components/Tickets'
-const App = ()=>{
-
-  const movieName = "Baahubali The Epic Movie Of India!" 
-  const yearofLaunch = 2015
+import './App.css';
+import String from './components/String'
+import Number from './components/Number'
+import Ternary_operator from './components/Ternary_operator'
+import Nullish from './components/Nullish'
+import Optional from './components/Optional'
+import Map from './components/Map'
+const App = () => {
 
   return (
-    <> 
-    <header>
-       <div className="title">
-        <h1 className='titlename'>{movieName} {yearofLaunch}</h1>
-      </div>
-    </header>
+    <>
+      <section>
+        <h1>this is string content</h1>
+        <String />
+        </section>
 
-    <section>
-      <Banner/>
-    </section>
+      <section>
+        <h1>this is number content</h1>
+        <Number />
+      </section>
 
+      <section>
+        <h1>this is Ternary_operator content</h1>
+        <Ternary_operator />
+      </section>
 
-    <section style={{marginTop:"20px"}}>
-      <Crew />
+      <section>
+        <h1>this is Nullish content</h1>
+        <Nullish />
+      </section>
 
-    </section>
-       
+      <section>
+         <h1>this is Optional content</h1>
+        <Optional />
+      </section>
 
-       <section  style={{marginTop:"20px"}}>
-        
-         <Tickets/>
-
-       </section>
-
+      <section>
+         <h1>this is Map content</h1>
+        <Map />
+      </section>
 
     </>
   )
