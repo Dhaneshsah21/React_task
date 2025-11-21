@@ -1,6 +1,6 @@
 
 
-function Banner() {
+const Banner=()=> {
   return (
     <section className="banner-wrapper">
       <div className="hero-banner">Spice Garden Restaurant</div>

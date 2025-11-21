@@ -1,4 +1,4 @@
-function Home() {
+const Home =()=> {
   return (
     <div className="page-section">
    <h1>Welcome to Spice Garden Restaurant</h1>

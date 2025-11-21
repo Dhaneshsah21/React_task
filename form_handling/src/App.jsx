@@ -10,7 +10,7 @@ import Menu from "./pages/Menu";
 import Gallery from "./pages/Gallery";
 import Contact from "./pages/Contact";
 
-function App() {
+const App=()=> {
   return (
     <>
       <Navbar />

@@ -1,4 +1,4 @@
-function Gallery() {
+const Gallery=()=> {
   return (
     <div className="page-section">
       <h1>Food Gallery</h1>

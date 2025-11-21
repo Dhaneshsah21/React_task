@@ -1,4 +1,4 @@
-function Menu() {
+const Menu=()=> {
   return (
     <div className="page-section">
       <h1>Our Menu</h1>

@@ -1,4 +1,4 @@
-function About() {
+const Contact=()=> {
   return (
     <div className="page-section">
       <h1>About Spice Garden</h1>

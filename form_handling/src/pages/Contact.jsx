@@ -1,4 +1,4 @@
-function Contact() {
+const Contact=()=> {
   return (
     <div className="page-section">
       <h1>Contact Us</h1>
